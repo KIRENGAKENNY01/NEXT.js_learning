@@ -1,4 +1,4 @@
 
 export default function Register(){
-    return <h1 className="text-[200px] text-center">Register</h1>
+    return <h1 className="text-[100px] text-center">Register</h1>
 }

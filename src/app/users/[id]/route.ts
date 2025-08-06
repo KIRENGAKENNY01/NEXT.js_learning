@@ -1,3 +1,6 @@
+/*      ---------------In this folder we are creating  a GET function that returns a single user depending on ID-----------
+  */
+
 import { users } from "../route";
 
 export async function GET(
